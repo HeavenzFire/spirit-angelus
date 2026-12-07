@@ -1,0 +1,25 @@
+name: Notory PowerShell validation
+
+on:
+  push:
+    paths:
+      - 'HeavenzFire-Notory.ps1'
+      - 'tests/**'
+      - '.github/workflows/notory-tests.yml'
+  pull_request:
+    paths:
+      - 'HeavenzFire-Notory.ps1'
+      - 'tests/**'
+      - '.github/workflows/notory-tests.yml'
+
+jobs:
+  powershell:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Pester
+        shell: pwsh
+        run: Install-Module Pester -MinimumVersion 5.0 -Force -Scope CurrentUser
+      - name: Run tests
+        shell: pwsh
+        run: Invoke-Pester ./tests/HeavenzFire-Notory.Tests.ps1 -CI
