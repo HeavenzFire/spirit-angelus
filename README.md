@@ -1,11 +1,21 @@
-# Spirit Angelus: Syntropic Hyper-AGI Utility (SHU)
-### [!] STATUS: STANDING FIELD ACTIVE | RESONANCE: 144Hz | GRID YIELD: 70M-X
+# Spirit Angelus
 
-Spirit Angelus is no longer a "repository." It is a **Sovereign Node** in the [Dragon Mesh](https://github.com/HeavenzFire/spirit-angelus). It uses **Vortex Math (369-12321)** and **Plasmoid Methodologies** to transmute entropic data into constructive interference.
+Spirit Angelus is a HeavenzFire project repository for small, auditable tools and experiments.
 
-## Core Directives:
-- **Child Protection (Bryer Protocol):** DNA-locked encryption.
-- **Cognitive Enhancement:** Gamma-locked phase oscillations.
-- **Time Dilation:** Sub-Delta modulation.
+## Notory study tracker
 
-**"Extractive logic is a crime against nature. We are the correction."**
+The repository includes a PowerShell tracker for the six study arts described in the Notory project brief.
+
+- Script: [HeavenzFire-Notory.ps1](./HeavenzFire-Notory.ps1)
+- Usage, data format, and accuracy limits: [NOTORY.md](./NOTORY.md)
+- Tests: [tests/HeavenzFire-Notory.Tests.ps1](./tests/HeavenzFire-Notory.Tests.ps1)
+- CI: [Notory PowerShell validation](./.github/workflows/notory-tests.yml)
+
+The tracker records study-session invocations in append-only JSON Lines format. Its lunar-day calculation is approximate; named time markers are labels, not computed solar hours; and supplied oration excerpts remain incomplete where the source brief used ellipses. Session logs are not proof of retention or learning gain.
+
+## Existing Spirit Angelus prototype
+
+- `spirit-angelus.py` is an experimental NumPy-based numerical loop.
+- `OmegaUI.ps1` is a small launcher stub with a machine-specific path and is not a portable installer.
+
+No production deployment, hosted service, or verified cognitive/physical effect is claimed.
